@@ -2,6 +2,19 @@
 
 The changes people will notice, newest first. The version is shown at the bottom of Settings.
 
+## 1.0.1 (2026-12-15)
+
+OpenReader is now **Sakurink**. Same app, same library and reading progress, with a new name. It installs straight over 1.0.0.
+
+### New
+- **Mark previous as read**: long-press a chapter, then tap **Mark previous as read** to mark it and every chapter before it as read.
+- **Source updates at a glance**: the Sources tab shows a badge when your sources have new versions, and **Update all** updates them in one tap. Turn on **Update sources automatically** in Settings > Sources to have them update on their own.
+- **Source icons in Browse**, the same ones the Sources tab shows.
+- **Better image support** for sources that need extra decoding.
+
+### Fixed
+- Zooming in on a page in the Right to left, Left to right or Vertical modes no longer sometimes leaves the screen black.
+
 ## 1.0.0 (2026-12-10)
 
 OpenReader 1.0 is here.
